@@ -1,4 +1,4 @@
-publiccodeYmlVersion: '0.2'
+publiccodeYmlVersion: '0'
 name: 18app (app nativa)
 releaseDate: '2019-02-05'
 url: 'https://github.com/italia/18app'
@@ -18,27 +18,22 @@ maintenance:
       website: 'http://www.sogei.it/'
       until: '2020-03-21'
 legal:
-  repoOwner: MIBAC
   license: GPL-3.0
   mainCopyrightOwner: MIBAC
+organisation:
+  name: MIBAC
+  uri: 'urn:x-italian-pa:m_bac'
 intendedAudience:
   countries:
-    - it
+    - IT
   scope:
     - culture
 localisation:
-  localisationReady: no
+  localisationReady: false
   availableLanguages:
     - it
-it:
-  countryExtensionVersion: '0.2'
-  piattaforme:
-    spid: yes
-  riuso:
-    codiceIPA: m_bac
 description:
   it:
-    genericName: mobile app
     shortDescription: App nativa ufficiale per il Bonus Cultura 18app
     screenshots:
       - screenshots/cover.png
